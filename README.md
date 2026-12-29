@@ -12,7 +12,7 @@ Proximity and Ambient Light Sensor with Infrared Emitter, I2C Interface
 
 ### VCNL4010 Datasheet
 
-[VCNL4010 Datasheet](http://www.vishay.com/docs/83462/vcnl4010.pdf)
+[VCNL4010 Datasheet](https://datasheets.pro/pdf/vcnl4010)
 
 ## Releases
 
